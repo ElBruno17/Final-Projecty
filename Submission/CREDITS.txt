@@ -10,7 +10,9 @@ Third-party art
   https://assetstore.unity.com/packages/2d/characters/bringer-of-death-free-195719
   The minions also use the sprites of this pack (smaller and tinted).
 - Background picture                                                        Assets/Art/Background_Original.png
-  Source: TODO - write the link / artist of the picture here
+  "Game level background, dungeon, underground arcade video game", Shutterstock image 2318625961
+  https://www.shutterstock.com/image-illustration/game-level-background-dungeon-underground-arcade-2318625961
+  A small preview of the picture was used. Copyright belongs to its owner.
   BG_1_Glow, BG_2_Cave and BG_3_Frame are parallax layers cut from this picture.
 
 Font
