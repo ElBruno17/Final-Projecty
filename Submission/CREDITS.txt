@@ -19,11 +19,10 @@ Font
 
 Audio
 -----
-- Phase 1: "The Amazing Spider-Man Soundtrack - Boss Theme"                 Assets/Audio
-- Phase 2: "The Amazing Spider-Man Soundtrack - Boss Theme 2"               Assets/Audio
-  Music of the video game The Amazing Spider-Man. Copyright belongs to its owners.
-  Used only for this non-commercial course project.
-  Source: TODO - write the composer and the link where the files were taken from
+- Phase 1 music: "Boss Battle Theme" by CleytonKauffman, licence CC0         Assets/Audio/Music_Phase1.mp3
+  https://opengameart.org/content/boss-battle-theme
+- Phase 2 music: "Epic Boss Battle" by Juhani Junkala, licence CC0            Assets/Audio/Music_Phase2.wav
+  https://opengameart.org/content/boss-battle-music  (volume lowered)
 - Sword sounds: "SwordSoundPack" by Edoardo Gigante (Unity Asset Store)
   https://assetstore.unity.com/packages/package/177824
   Slash = SWORD_14, hit = SWORD_09, block = SWORD_20 (shortened copies in Assets/Audio)
