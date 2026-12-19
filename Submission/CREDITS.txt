@@ -1,0 +1,39 @@
+BOSS FIGHT 2D - ASSET CREDITS
+=============================
+
+Third-party art
+---------------
+- Player character: "Hero Knight" by Luiz Melo (Unity Asset Store)          Assets/Hero_Knight
+  https://assetstore.unity.com/packages/2d/characters/hero-knight-167779
+  Note: this is NOT the "Hero Knight - Pixel Art" asset by Sven Thole that was used in class.
+- Boss: "Bringer Of Death (free)" by Clembod (Unity Asset Store)            Assets/Bringer Of Death
+  https://assetstore.unity.com/packages/2d/characters/bringer-of-death-free-195719
+  The minions also use the sprites of this pack (smaller and tinted).
+- Background picture                                                        Assets/Art/Background_Original.png
+  Source: TODO - write the link / artist of the picture here
+  BG_1_Glow, BG_2_Cave and BG_3_Frame are parallax layers cut from this picture.
+
+Font
+----
+- Oswald Bold, SIL Open Font License, included with Unity TextMesh Pro      Assets/TextMesh Pro/Fonts
+
+Audio
+-----
+- Phase 1: "The Amazing Spider-Man Soundtrack - Boss Theme"                 Assets/Audio
+- Phase 2: "The Amazing Spider-Man Soundtrack - Boss Theme 2"               Assets/Audio
+  Music of the video game The Amazing Spider-Man. Copyright belongs to its owners.
+  Used only for this non-commercial course project.
+  Source: TODO - write the composer and the link where the files were taken from
+- Sword sounds: "SwordSoundPack" by Edoardo Gigante (Unity Asset Store)
+  https://assetstore.unity.com/packages/package/177824
+  Slash = SWORD_14, hit = SWORD_09, block = SWORD_20 (shortened copies in Assets/Audio)
+
+Made for this project with the help of Claude (Anthropic's AI assistant)
+-----------------------------------------------------------------------
+- Foreground rocks and roots (BG_4_*), soul ball, shield, particle texture  Assets/Art
+- Other sound effects (Hero_Hurt, Hero_Jump, Boss_*, Ball_*, Minion_*,
+  Win, Lose), synthesized; Boss_Scythe is made from SwordSoundPack     Assets/Audio
+- Parallax layers, animator controllers, particle effects, scene setup
+- Game scripts                                                              Assets/Scripts
+
+Engine: Unity 6 (6000.6.2f1), URP 2D, Input System, TextMesh Pro
