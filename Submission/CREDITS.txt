@@ -29,8 +29,8 @@ Audio
   https://assetstore.unity.com/packages/package/177824
   Slash = SWORD_14, hit = SWORD_09, block = SWORD_20 (shortened copies in Assets/Audio)
 
-Made for this project with the help of Claude (Anthropic's AI assistant)
------------------------------------------------------------------------
+Made for this project
+---------------------
 - Foreground rocks and roots (BG_4_*), soul ball, shield, particle texture  Assets/Art
 - Other sound effects (Hero_Hurt, Hero_Jump, Boss_*, Ball_*, Minion_*,
   Win, Lose), synthesized; Boss_Scythe is made from SwordSoundPack     Assets/Audio
